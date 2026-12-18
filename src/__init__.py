@@ -1,0 +1,1 @@
+"""Course rating prediction package."""

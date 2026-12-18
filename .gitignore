@@ -1,0 +1,20 @@
+# Course data and generated artifacts
+/group_task1_rating_course/
+/data/*
+!/data/README.md
+/outputs/*
+!/outputs/.gitkeep
+*.pkl
+*.npz
+*.joblib
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db

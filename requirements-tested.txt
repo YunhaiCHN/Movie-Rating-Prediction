@@ -1,0 +1,8 @@
+# Exact versions used in the completed local run (Python 3.7.8, Windows).
+# For another Python version, install requirements.txt instead.
+numpy==1.21.6
+pandas==1.3.5
+scipy==1.7.3
+scikit-learn==1.0.2
+threadpoolctl==3.1.0
+joblib==1.3.2

@@ -1,0 +1,5 @@
+model,weight
+bias,5.3291564501268886e-17
+item_knn,0.4139806035717356
+matrix_factorization,0.5860193964282643
+attribute_ridge,1.6420616707144806e-17

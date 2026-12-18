@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "splits": [
+    {
+      "split": "validation",
+      "fit_n": 640154,
+      "calibration_n": 76819,
+      "validation_n": 160039,
+      "checks": "disjoint splits, weights, prediction IDs/ranges, all RMSE, ablations, group counts"
+    },
+    {
+      "split": "time_validation",
+      "fit_n": 775358,
+      "calibration_n": 93043,
+      "validation_n": 24835,
+      "checks": "disjoint splits, weights, prediction IDs/ranges, all RMSE, ablations, group counts"
+    }
+  ],
+  "submission_rows": 200016,
+  "submission_checks": "unique/exact template order, finite [1,5], frozen primary weights, 8-decimal serialization"
+}

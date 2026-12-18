@@ -1,0 +1,35 @@
+2026-12-18 10:46:25,787 Loaded train=800193 test=200016 users=6040 items=3883
+2026-12-18 10:46:30,044 validation_calibration | bias | training rows=563335
+2026-12-18 10:46:33,754 validation_calibration | item_knn | training rows=563335
+2026-12-18 10:46:42,603 validation_calibration | matrix_factorization | training rows=563335
+2026-12-18 10:46:47,252 validation_calibration | attribute_ridge | training rows=563335
+2026-12-18 10:47:03,039 validation_evaluation | bias | training rows=640154
+2026-12-18 10:47:06,946 validation_evaluation | item_knn | training rows=640154
+2026-12-18 10:47:16,958 validation_evaluation | matrix_factorization | training rows=640154
+2026-12-18 10:47:22,299 validation_evaluation | attribute_ridge | training rows=640154
+2026-12-18 10:47:42,472 validation | bias | RMSE 0.910064
+2026-12-18 10:47:43,580 validation | item_knn | RMSE 0.896542
+2026-12-18 10:47:44,685 validation | matrix_factorization | RMSE 0.890358
+2026-12-18 10:47:45,888 validation | attribute_ridge | RMSE 0.912853
+2026-12-18 10:47:47,085 validation | equal_average | RMSE 0.881533
+2026-12-18 10:47:48,295 validation | blend | RMSE 0.871175
+2026-12-18 10:47:50,562 time_validation_calibration | bias | training rows=682315
+2026-12-18 10:47:54,658 time_validation_calibration | item_knn | training rows=682315
+2026-12-18 10:48:00,856 time_validation_calibration | matrix_factorization | training rows=682315
+2026-12-18 10:48:04,299 time_validation_calibration | attribute_ridge | training rows=682315
+2026-12-18 10:48:16,089 time_validation_evaluation | bias | training rows=775358
+2026-12-18 10:48:18,918 time_validation_evaluation | item_knn | training rows=775358
+2026-12-18 10:48:25,495 time_validation_evaluation | matrix_factorization | training rows=775358
+2026-12-18 10:48:29,461 time_validation_evaluation | attribute_ridge | training rows=775358
+2026-12-18 10:48:43,888 time_validation | bias | RMSE 0.922759
+2026-12-18 10:48:44,283 time_validation | item_knn | RMSE 0.976610
+2026-12-18 10:48:44,718 time_validation | matrix_factorization | RMSE 0.913636
+2026-12-18 10:48:45,153 time_validation | attribute_ridge | RMSE 0.919355
+2026-12-18 10:48:45,564 time_validation | equal_average | RMSE 0.907292
+2026-12-18 10:48:46,041 time_validation | blend | RMSE 0.914903
+2026-12-18 10:48:46,116 full_refit | bias | training rows=800193
+2026-12-18 10:48:49,632 full_refit | item_knn | training rows=800193
+2026-12-18 10:48:57,761 full_refit | matrix_factorization | training rows=800193
+2026-12-18 10:49:01,991 full_refit | attribute_ridge | training rows=800193
+2026-12-18 10:49:21,230 Submission verified: 200016 rows, id/rating, finite in [1,5]
+2026-12-18 10:49:21,293 Finished in 177.2 seconds
