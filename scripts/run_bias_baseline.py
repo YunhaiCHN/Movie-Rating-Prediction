@@ -20,7 +20,8 @@ from models.bias import BiasModel
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", type=Path, default=PROJECT_DIR.parent / "group_task1_rating_course")
+    default_data = PROJECT_DIR / "data" if (PROJECT_DIR / "data" / "train.csv").exists() else PROJECT_DIR.parent / "group_task1_rating_course"
+    parser.add_argument("--data-dir", type=Path, default=default_data)
     parser.add_argument("--output-dir", type=Path, default=PROJECT_DIR / "outputs")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--validation-fraction", type=float, default=0.2)

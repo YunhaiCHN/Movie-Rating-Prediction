@@ -2,6 +2,13 @@
   "passed": true,
   "splits": [
     {
+      "split": "user_temporal",
+      "fit_n": 640166,
+      "calibration_n": 95964,
+      "validation_n": 160027,
+      "checks": "disjoint splits, weights, prediction IDs/ranges, all RMSE, ablations, group counts"
+    },
+    {
       "split": "validation",
       "fit_n": 640154,
       "calibration_n": 76819,
@@ -16,6 +23,7 @@
       "checks": "disjoint splits, weights, prediction IDs/ranges, all RMSE, ablations, group counts"
     }
   ],
+  "selected_submission_ensemble": "gbdt_stack",
   "submission_rows": 200016,
-  "submission_checks": "unique/exact template order, finite [1,5], frozen primary weights, 8-decimal serialization"
+  "submission_checks": "unique/exact template order, finite [1,5], matches selected primary ensemble, 8-decimal serialization"
 }

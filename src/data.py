@@ -79,6 +79,37 @@ def make_validation_queries(train: pd.DataFrame, val_idx: np.ndarray) -> pd.Data
     return train.iloc[val_idx][["id", "user_id", "item_id", "day"]].reset_index(drop=True)
 
 
+def make_user_temporal_split(
+    train: pd.DataFrame, validation_fraction: float = 0.2, random_state: int = 42
+) -> tuple[np.ndarray, np.ndarray]:
+    """Per-user chronological holdout mirroring the supplied train/test split.
+
+    For each user, ratings are sorted by ``day`` with deterministic seeded
+    tie-breaking (never using ``id``). The final ``round(fraction * n_u)``
+    ratings of each user form the validation set.
+    """
+    if not 0 < validation_fraction < 1:
+        raise ValueError("validation_fraction must be between 0 and 1")
+    rng = np.random.RandomState(random_state)
+    order = pd.DataFrame({
+        "idx": np.arange(len(train)),
+        "user_id": train["user_id"].astype(str).to_numpy(),
+        "day": pd.to_numeric(train["day"], errors="raise").to_numpy(),
+        "tie": rng.random(len(train)),
+    }).sort_values(["user_id", "day", "tie"], kind="mergesort")
+    u_rank = order.groupby("user_id").cumcount().to_numpy()
+    u_n = order.groupby("user_id")["idx"].transform("size").to_numpy()
+    n_val = np.rint(validation_fraction * u_n).astype(int)
+    # Always keep at least one training observation per user when n_u >= 2.
+    n_val = np.where(u_n >= 2, np.clip(n_val, 1, u_n - 1), 0)
+    is_val = u_rank >= (u_n - n_val)
+    fit_idx = np.sort(order.loc[~is_val, "idx"].to_numpy())
+    val_idx = np.sort(order.loc[is_val, "idx"].to_numpy())
+    if not len(fit_idx) or not len(val_idx):
+        raise ValueError("Per-user temporal split produced an empty partition")
+    return fit_idx, val_idx
+
+
 def make_time_validation_split(
     train: pd.DataFrame, cutoff_day: int = 365
 ) -> tuple[np.ndarray, np.ndarray]:

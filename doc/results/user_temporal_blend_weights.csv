@@ -1,0 +1,10 @@
+model,weight
+bias,1.0449264007880375e-17
+temporal_bias,1.712180583345641e-17
+item_knn,0.4811732429939717
+user_knn,2.6516421311541706e-17
+ease,0.08093370768414408
+matrix_factorization,0.0
+wr_als,0.4378930493218843
+attribute_ridge,0.0
+content_ridge,0.0

@@ -1,4 +1,4 @@
-"""Regularized global/user/item bias baseline."""
+"""Regularized global/user/item bias baseline (vectorized)."""
 
 from __future__ import annotations
 
@@ -26,29 +26,30 @@ class BiasModel:
         missing = required - set(train_ratings.columns)
         if missing:
             raise ValueError(f"train_ratings missing columns: {sorted(missing)}")
-        data = train_ratings[["user_id", "item_id", "rating"]].copy()
-        data["user_id"] = data["user_id"].astype(str)
-        data["item_id"] = data["item_id"].astype(str)
-        data["rating"] = data["rating"].astype(float)
-        self.global_mean = float(data["rating"].mean())
-        self.user_bias = {key: 0.0 for key in data["user_id"].unique()}
-        self.item_bias = {key: 0.0 for key in data["item_id"].unique()}
+
+        u_codes, u_uniques = pd.factorize(train_ratings["user_id"].astype(str), sort=False)
+        i_codes, i_uniques = pd.factorize(train_ratings["item_id"].astype(str), sort=False)
+        ratings = train_ratings["rating"].to_numpy(dtype=np.float64)
+        n_u, n_i = len(u_uniques), len(i_uniques)
+
+        self.global_mean = float(ratings.mean())
+        rc = ratings - self.global_mean
+        bu = np.zeros(n_u, dtype=np.float64)
+        bi = np.zeros(n_i, dtype=np.float64)
+        cu = np.bincount(u_codes, minlength=n_u).astype(np.float64)
+        ci = np.bincount(i_codes, minlength=n_i).astype(np.float64)
 
         for _ in range(self.epochs):
-            residual_item = data["rating"] - self.global_mean - data["item_id"].map(self.item_bias)
-            user_sum = residual_item.groupby(data["user_id"]).sum()
-            user_n = data.groupby("user_id").size()
-            self.user_bias = (user_sum / (self.reg_user + user_n)).to_dict()
+            bu = np.bincount(u_codes, weights=rc - bi[i_codes], minlength=n_u) / (self.reg_user + cu)
+            bi = np.bincount(i_codes, weights=rc - bu[u_codes], minlength=n_i) / (self.reg_item + ci)
 
-            residual_user = data["rating"] - self.global_mean - data["user_id"].map(self.user_bias)
-            item_sum = residual_user.groupby(data["item_id"]).sum()
-            item_n = data.groupby("item_id").size()
-            self.item_bias = (item_sum / (self.reg_item + item_n)).to_dict()
+        self.user_bias = dict(zip(u_uniques.tolist(), bu.tolist()))
+        self.item_bias = dict(zip(i_uniques.tolist(), bi.tolist()))
         return self
 
     def predict(self, query: pd.DataFrame, users=None, items=None) -> np.ndarray:
         if self.global_mean is None:
             raise RuntimeError("Call fit() before predict()")
-        user_effect = query["user_id"].astype(str).map(self.user_bias).fillna(0.0).to_numpy()
-        item_effect = query["item_id"].astype(str).map(self.item_bias).fillna(0.0).to_numpy()
+        user_effect = query["user_id"].astype(str).map(self.user_bias).fillna(0.0).to_numpy(dtype=np.float64)
+        item_effect = query["item_id"].astype(str).map(self.item_bias).fillna(0.0).to_numpy(dtype=np.float64)
         return self.global_mean + user_effect + item_effect
