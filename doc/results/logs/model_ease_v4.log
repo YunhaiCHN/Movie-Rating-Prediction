@@ -1,0 +1,9 @@
+[2026-12-21 16:59:55] === EASE^R v4: Expanded Double-Density Power Grid ===
+[2026-12-21 17:00:11]   NEW BEST {'lam': 3500.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 15.1443, 'user_pow': -0.6, 'item_pow': -0.6} -> val RMSE = 0.866725
+[2026-12-21 17:00:11]   NEW BEST {'lam': 3500.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 13.6455, 'user_pow': -0.6, 'item_pow': -0.45} -> val RMSE = 0.866250
+[2026-12-21 17:00:12]   NEW BEST {'lam': 3500.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 14.7089, 'user_pow': -0.5, 'item_pow': -0.6} -> val RMSE = 0.865663
+[2026-12-21 17:00:12]   NEW BEST {'lam': 3500.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 13.4023, 'user_pow': -0.5, 'item_pow': -0.45} -> val RMSE = 0.864908
+[2026-12-21 17:00:12]   NEW BEST {'lam': 3500.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 12.8165, 'user_pow': -0.4, 'item_pow': -0.45} -> val RMSE = 0.864272
+[2026-12-21 17:00:44]   NEW BEST {'lam': 5000.0, 'use_implicit': True, 'imp_weight': 0.45, 'alpha': 15.5945, 'user_pow': -0.4, 'item_pow': -0.45} -> val RMSE = 0.863858
+[2026-12-21 17:01:34] UPDATED ease -> 0.863858 (beat v3 0.866179)
+[2026-12-21 17:01:34] DONE ease_v4 in 107.4s | best=0.863858

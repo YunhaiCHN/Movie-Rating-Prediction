@@ -1,0 +1,12 @@
+[2026-12-21 16:43:21] === WR-ALS v3: Multi-Rank Ensemble + Time-Weighted ALS ===
+[2026-12-21 16:44:15]   time-weight tau=     0 (rank=24, seed=42) -> val RMSE = 0.860408
+[2026-12-21 16:45:11]   time-weight tau=   200 (rank=24, seed=42) -> val RMSE = 0.860231
+[2026-12-21 16:46:05]   time-weight tau=   500 (rank=24, seed=42) -> val RMSE = 0.860112
+[2026-12-21 16:47:12]   time-weight tau=  1000 (rank=24, seed=42) -> val RMSE = 0.860183
+[2026-12-21 16:50:17]   Multi-Rank rank=16 (3-seed, tau=500) -> val RMSE = 0.856559
+[2026-12-21 16:52:33]   Multi-Rank rank=24 (3-seed, tau=500) -> val RMSE = 0.858241
+[2026-12-21 16:54:45]   Multi-Rank rank=36 (3-seed, tau=500) -> val RMSE = 0.859155
+[2026-12-21 16:57:48]   Multi-Rank rank=56 (3-seed, tau=500) -> val RMSE = 0.860944
+[2026-12-21 16:57:48]   Multi-Rank Avg (16+24+36+56, 12 models!) -> val RMSE = 0.857085 (vs v2 0.857993)
+[2026-12-21 16:57:48] UPDATED als_mf -> 0.857085
+[2026-12-21 16:57:48] DONE als_mf_v3 in 880.1s

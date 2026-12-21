@@ -1,0 +1,7 @@
+[2026-12-21 16:42:44] === EASE^R v3: High-Lambda Boundary + Double Density Scaling ===
+[2026-12-21 16:43:01]   NEW BEST {'lam': 2500.0, 'use_implicit': True, 'imp_weight': 0.35, 'alpha': 7.8756, 'user_pow': -0.3, 'item_pow': -0.2} -> val RMSE = 0.867040
+[2026-12-21 16:43:18]   NEW BEST {'lam': 2500.0, 'use_implicit': True, 'imp_weight': 0.5, 'alpha': 7.699, 'user_pow': -0.3, 'item_pow': -0.2} -> val RMSE = 0.866664
+[2026-12-21 16:43:36]   NEW BEST {'lam': 4500.0, 'use_implicit': True, 'imp_weight': 0.35, 'alpha': 10.5972, 'user_pow': -0.3, 'item_pow': -0.2} -> val RMSE = 0.866376
+[2026-12-21 16:43:54]   NEW BEST {'lam': 4500.0, 'use_implicit': True, 'imp_weight': 0.5, 'alpha': 10.1892, 'user_pow': -0.3, 'item_pow': -0.2} -> val RMSE = 0.866179
+[2026-12-21 16:45:08] UPDATED ease -> 0.866179 (beat v2 0.869892)
+[2026-12-21 16:45:08] DONE ease_v3 in 152.6s | best=0.866179

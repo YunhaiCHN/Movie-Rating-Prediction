@@ -1,0 +1,4 @@
+[2026-12-21 16:58:42] === WR-ALS v4: Optimal Low-Rank (12+16+20) Time-Weighted Ensemble ===
+[2026-12-21 17:05:51] WR-ALS v4 (12+16+20, 4-seed each = 12 models, tau=500) -> val RMSE = 0.855301 (vs v3 0.857085)
+[2026-12-21 17:05:51] UPDATED als_mf -> 0.855301
+[2026-12-21 17:05:51] DONE als_mf_v4 in 431.8s

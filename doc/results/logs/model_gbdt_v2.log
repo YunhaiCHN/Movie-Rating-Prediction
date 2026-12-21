@@ -1,0 +1,4 @@
+[2026-12-21 16:44:35] === GBDT v2: Same-Day Session + Item Drift + Multi-Tree Ensemble ===
+[2026-12-21 16:51:21] GBDT v2 val RMSE = 0.869845 (vs v1 0.872746)
+[2026-12-21 16:51:21] UPDATED gbdt -> 0.869845
+[2026-12-21 16:51:21] DONE gbdt_v2 in 410.6s

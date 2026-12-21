@@ -92,7 +92,7 @@ def fit_scale_params(delta, base, y_true):
 def train_and_predict(tr_df, pred_df, users_df, items_df, u2idx, i2idx,
                       reg_u=5.0, reg_i=12.0, prior_reg=3.0,
                       lam=500.0, use_implicit=True, imp_weight=0.3,
-                      alpha=1.8, user_pow=0.0):
+                      alpha=1.8, user_pow=0.0, item_pow=0.0):
     n_u, n_i = len(u2idx), len(i2idx)
     u_tr, i_tr = tr_df['u'].values, tr_df['i'].values
     r_tr = tr_df['rating'].values.astype(np.float64)
@@ -113,9 +113,10 @@ def train_and_predict(tr_df, pred_df, users_df, items_df, u2idx, i2idx,
 
     if user_pow != 0.0:
         u_cnt = np.asarray(B.sum(axis=1)).ravel()[u_pr]
-        # Reference count = median (~61)
-        scale = np.power(np.maximum(u_cnt, 1.0) / 100.0, user_pow)
-        delta = delta * scale
+        delta = delta * np.power(np.maximum(u_cnt, 1.0) / 100.0, user_pow)
+    if item_pow != 0.0:
+        i_cnt = np.asarray(B.sum(axis=0)).ravel()[i_pr]
+        delta = delta * np.power(np.maximum(i_cnt, 1.0) / 200.0, item_pow)
 
     return clip_preds(base + alpha * delta)
 

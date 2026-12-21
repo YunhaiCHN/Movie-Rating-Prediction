@@ -1,0 +1,18 @@
+[2026-12-21 16:42:20] === ItemKNN v3: Boundary Expansion + Recency Weighting ===
+[2026-12-21 16:42:22]   NEW BEST {'top_k': 35, 'sim_power': 1.25, 'denom_shrink': 0.02, 'alpha': 1.1784, 'rec_tau': 0.0} -> val RMSE = 0.856862
+[2026-12-21 16:42:24]   NEW BEST {'top_k': 35, 'sim_power': 1.25, 'denom_shrink': 0.05, 'alpha': 1.2591, 'rec_tau': 0.0} -> val RMSE = 0.855975
+[2026-12-21 16:42:26]   NEW BEST {'top_k': 35, 'sim_power': 1.25, 'denom_shrink': 0.12, 'alpha': 1.4059, 'rec_tau': 0.0} -> val RMSE = 0.855312
+[2026-12-21 16:42:31]   NEW BEST {'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.2956, 'rec_tau': 0.0} -> val RMSE = 0.854734
+[2026-12-21 16:42:33]   NEW BEST {'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.12, 'alpha': 1.5335, 'rec_tau': 0.0} -> val RMSE = 0.854538
+[2026-12-21 16:43:13]   NEW BEST {'top_k': 55, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.3943, 'rec_tau': 0.0} -> val RMSE = 0.854206
+[2026-12-21 16:43:17]   NEW BEST {'top_k': 55, 'sim_power': 1.5, 'denom_shrink': 0.12, 'alpha': 1.6425, 'rec_tau': 0.0} -> val RMSE = 0.853659
+[2026-12-21 16:44:05]   NEW BEST {'top_k': 85, 'sim_power': 1.5, 'denom_shrink': 0.12, 'alpha': 1.7215, 'rec_tau': 0.0} -> val RMSE = 0.853474
+[2026-12-21 16:46:11] --- Testing Exponential Recency Weighting ---
+[2026-12-21 16:46:15]   rec_tau=   15, alpha=1.739 -> val RMSE = 0.856452
+[2026-12-21 16:46:18]   rec_tau=   30, alpha=1.744 -> val RMSE = 0.855257
+[2026-12-21 16:46:22]   rec_tau=   60, alpha=1.750 -> val RMSE = 0.854092
+[2026-12-21 16:46:26]   rec_tau=  120, alpha=1.754 -> val RMSE = 0.853107
+[2026-12-21 16:46:29]   rec_tau=  250, alpha=1.751 -> val RMSE = 0.852667
+[2026-12-21 16:46:33]   rec_tau=  500, alpha=1.744 -> val RMSE = 0.852737
+[2026-12-21 16:46:33] UPDATED item_knn -> 0.852667 (beat v2 0.855102)
+[2026-12-21 16:46:33] DONE item_knn_v3 in 262.5s | best=0.852667
