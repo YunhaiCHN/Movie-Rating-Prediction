@@ -1,0 +1,6 @@
+[2026-12-21 15:24:50] === Model 7: Tabular + Metadata + Temporal GBDT (HistGBM) ===
+[2026-12-21 15:31:29]   Config 1 (leaf=63, lr=0.05, l2=10, iters=400): val RMSE = 0.874409
+[2026-12-21 15:35:54]   Config (leaf=31, min=150, l2=20.0, lr=0.04, iters=500): val RMSE = 0.875845
+[2026-12-21 15:40:18]   Config (leaf=127, min=150, l2=20.0, lr=0.04, iters=500): val RMSE = 0.872746
+[2026-12-21 15:41:10]   Config (leaf=63, min=200, l2=30.0, lr=0.03, iters=500): val RMSE = 0.874920
+[2026-12-21 15:41:10] DONE gbdt in 984.2s | best val RMSE = 0.872746

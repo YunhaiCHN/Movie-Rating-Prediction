@@ -1,0 +1,109 @@
+[2026-12-21 15:57:52] === Loaded 8 base models: ['bias', 'slope_one', 'user_knn', 'gbdt', 'ease', 'item_knn', 'als_mf', 'svdpp'] ===
+[2026-12-21 15:57:52]   Bias Baseline          | RMSE=0.907497 | MAE=0.715921 | mean=3.6104 | std=0.6289
+[2026-12-21 15:57:52]   Weighted Slope One     | RMSE=0.900945 | MAE=0.709906 | mean=3.6079 | std=0.6438
+[2026-12-21 15:57:52]   UserKNN                | RMSE=0.874156 | MAE=0.682346 | mean=3.6423 | std=0.7050
+[2026-12-21 15:57:52]   GBDT (HistGBM)         | RMSE=0.872746 | MAE=0.685619 | mean=3.6030 | std=0.6824
+[2026-12-21 15:57:52]   EASE^R (Implicit)      | RMSE=0.869892 | MAE=0.678482 | mean=3.6550 | std=0.6771
+[2026-12-21 15:57:52]   ItemKNN                | RMSE=0.855102 | MAE=0.666597 | mean=3.6358 | std=0.6980
+[2026-12-21 15:57:52]   WR-ALS (MF)            | RMSE=0.857993 | MAE=0.674892 | mean=3.6164 | std=0.6527
+[2026-12-21 15:57:52]   Meta-SVD++ (Neural)    | RMSE=0.845979 | MAE=0.664915 | mean=3.6037 | std=0.6832
+[2026-12-21 15:58:19] 
+=== Fusion Methods (5-fold User-GroupKFold OOF on val) ===
+[2026-12-21 15:58:20]   Equal Average                  | RMSE=0.857302 | MAE=0.674278
+[2026-12-21 15:58:20]   NNLS Weighted Avg              | RMSE=0.839758 | MAE=0.659329
+[2026-12-21 15:58:20]   Ridge Linear Stack             | RMSE=0.833383 | MAE=0.652043
+[2026-12-21 15:58:20]   Context-Aware GBDT Stack       | RMSE=0.832557 | MAE=0.652599
+[2026-12-21 15:58:20]   Hybrid Ridge+Stack (a=0.65)    | RMSE=0.832192 | MAE=0.652004
+[2026-12-21 15:58:20] 
+Best single model: Meta-SVD++ (Neural) (0.845979)
+[2026-12-21 15:58:20] Best fusion:       Hybrid Ridge+Stack (a=0.65) (0.832192) | gain = +0.013787
+[2026-12-21 15:58:20] 
+=== Learned Weights (mean across 5 user folds) ===
+[2026-12-21 15:58:20] Ridge intercept: -0.159731 | sum(ridge_w)=1.03357
+[2026-12-21 15:58:20]   Bias Baseline          | NNLS=0.0000 | Ridge=-0.4822
+[2026-12-21 15:58:20]   Weighted Slope One     | NNLS=0.0000 | Ridge=+0.0030
+[2026-12-21 15:58:20]   UserKNN                | NNLS=0.0000 | Ridge=+0.0442
+[2026-12-21 15:58:20]   GBDT (HistGBM)         | NNLS=0.0227 | Ridge=+0.2805
+[2026-12-21 15:58:20]   EASE^R (Implicit)      | NNLS=0.0000 | Ridge=+0.1184
+[2026-12-21 15:58:20]   ItemKNN                | NNLS=0.3775 | Ridge=+0.3987
+[2026-12-21 15:58:20]   WR-ALS (MF)            | NNLS=0.0000 | Ridge=+0.2120
+[2026-12-21 15:58:20]   Meta-SVD++ (Neural)    | NNLS=0.5998 | Ridge=+0.4590
+[2026-12-21 15:58:20] 
+=== Leave-One-Out Ablation (Ridge Linear Stack, 5-fold User-CV) ===
+[2026-12-21 15:58:20]   Drop Bias Baseline          -> RMSE=0.834886 (delta=+0.001504)
+[2026-12-21 15:58:20]   Drop Weighted Slope One     -> RMSE=0.833362 (delta=-0.000020)
+[2026-12-21 15:58:20]   Drop UserKNN                -> RMSE=0.833395 (delta=+0.000013)
+[2026-12-21 15:58:20]   Drop GBDT (HistGBM)         -> RMSE=0.835150 (delta=+0.001767)
+[2026-12-21 15:58:20]   Drop EASE^R (Implicit)      -> RMSE=0.833552 (delta=+0.000169)
+[2026-12-21 15:58:21]   Drop ItemKNN                -> RMSE=0.836115 (delta=+0.002732)
+[2026-12-21 15:58:21]   Drop WR-ALS (MF)            -> RMSE=0.833877 (delta=+0.000494)
+[2026-12-21 15:58:21]   Drop Meta-SVD++ (Neural)    -> RMSE=0.837067 (delta=+0.003684)
+[2026-12-21 15:58:21] 
+=== Error Analysis: By User History Rating Count (in inner train) ===
+[2026-12-21 15:59:17] === Loaded 8 base models: ['bias', 'slope_one', 'user_knn', 'gbdt', 'ease', 'item_knn', 'als_mf', 'svdpp'] ===
+[2026-12-21 15:59:17]   Bias Baseline          | RMSE=0.907497 | MAE=0.715921 | mean=3.6104 | std=0.6289
+[2026-12-21 15:59:17]   Weighted Slope One     | RMSE=0.900945 | MAE=0.709906 | mean=3.6079 | std=0.6438
+[2026-12-21 15:59:17]   UserKNN                | RMSE=0.874156 | MAE=0.682346 | mean=3.6423 | std=0.7050
+[2026-12-21 15:59:17]   GBDT (HistGBM)         | RMSE=0.872746 | MAE=0.685619 | mean=3.6030 | std=0.6824
+[2026-12-21 15:59:17]   EASE^R (Implicit)      | RMSE=0.869892 | MAE=0.678482 | mean=3.6550 | std=0.6771
+[2026-12-21 15:59:17]   ItemKNN                | RMSE=0.855102 | MAE=0.666597 | mean=3.6358 | std=0.6980
+[2026-12-21 15:59:17]   WR-ALS (MF)            | RMSE=0.857993 | MAE=0.674892 | mean=3.6164 | std=0.6527
+[2026-12-21 15:59:17]   Meta-SVD++ (Neural)    | RMSE=0.845979 | MAE=0.664915 | mean=3.6037 | std=0.6832
+[2026-12-21 15:59:21] Selected Ridge alpha = 1.0 (OOF RMSE = 0.833377)
+[2026-12-21 15:59:50] 
+=== Fusion Methods (5-fold User-GroupKFold OOF on val) ===
+[2026-12-21 15:59:50]   Equal Average                  | RMSE=0.857302 | MAE=0.674278
+[2026-12-21 15:59:50]   NNLS Weighted Avg              | RMSE=0.839758 | MAE=0.659329
+[2026-12-21 15:59:50]   Ridge Linear Stack             | RMSE=0.833377 | MAE=0.652007
+[2026-12-21 15:59:50]   Context-Aware GBDT Stack       | RMSE=0.832088 | MAE=0.652100
+[2026-12-21 15:59:50]   Hybrid Ridge+Stack (a=0.70)    | RMSE=0.831748 | MAE=0.651629
+[2026-12-21 15:59:50] 
+Best single model: Meta-SVD++ (Neural) (0.845979)
+[2026-12-21 15:59:50] Best fusion:       Hybrid Ridge+Stack (a=0.70) (0.831748) | gain = +0.014232
+[2026-12-21 15:59:50] 
+=== Learned Weights (mean across 5 user folds) ===
+[2026-12-21 15:59:50] Ridge intercept: -0.157428 | sum(ridge_w)=1.03294
+[2026-12-21 15:59:50]   Bias Baseline          | NNLS=0.0000 | Ridge=-0.5005
+[2026-12-21 15:59:50]   Weighted Slope One     | NNLS=0.0000 | Ridge=+0.0159
+[2026-12-21 15:59:50]   UserKNN                | NNLS=0.0000 | Ridge=+0.0448
+[2026-12-21 15:59:50]   GBDT (HistGBM)         | NNLS=0.0227 | Ridge=+0.2827
+[2026-12-21 15:59:50]   EASE^R (Implicit)      | NNLS=0.0000 | Ridge=+0.1173
+[2026-12-21 15:59:50]   ItemKNN                | NNLS=0.3775 | Ridge=+0.4008
+[2026-12-21 15:59:50]   WR-ALS (MF)            | NNLS=0.0000 | Ridge=+0.2139
+[2026-12-21 15:59:50]   Meta-SVD++ (Neural)    | NNLS=0.5998 | Ridge=+0.4581
+[2026-12-21 15:59:50] 
+=== Leave-One-Out Ablation (Ridge Linear Stack, 5-fold User-CV) ===
+[2026-12-21 15:59:51]   Drop Bias Baseline          -> RMSE=0.834885 (delta=+0.001508)
+[2026-12-21 15:59:51]   Drop Weighted Slope One     -> RMSE=0.833358 (delta=-0.000019)
+[2026-12-21 15:59:51]   Drop UserKNN                -> RMSE=0.833390 (delta=+0.000012)
+[2026-12-21 15:59:51]   Drop GBDT (HistGBM)         -> RMSE=0.835146 (delta=+0.001769)
+[2026-12-21 15:59:51]   Drop EASE^R (Implicit)      -> RMSE=0.833546 (delta=+0.000169)
+[2026-12-21 15:59:51]   Drop ItemKNN                -> RMSE=0.836109 (delta=+0.002731)
+[2026-12-21 15:59:52]   Drop WR-ALS (MF)            -> RMSE=0.833873 (delta=+0.000496)
+[2026-12-21 15:59:52]   Drop Meta-SVD++ (Neural)    -> RMSE=0.837054 (delta=+0.003677)
+[2026-12-21 15:59:52] 
+=== Error Analysis: By User History Rating Count (in inner train) ===
+[2026-12-21 15:59:52]   u_cnt 1-19    (n=  3189) | final=0.93351 | ridge=0.93697 | item_knn=0.96086 | svdpp=0.94831
+[2026-12-21 15:59:52]   u_cnt 20-49   (n= 14440) | final=0.87664 | ridge=0.87872 | item_knn=0.90159 | svdpp=0.88630
+[2026-12-21 15:59:52]   u_cnt 50-99   (n= 25191) | final=0.84827 | ridge=0.84992 | item_knn=0.87126 | svdpp=0.85885
+[2026-12-21 15:59:52]   u_cnt 100-199 (n= 39587) | final=0.83311 | ridge=0.83442 | item_knn=0.85760 | svdpp=0.84459
+[2026-12-21 15:59:52]   u_cnt 200-499 (n= 57987) | final=0.81909 | ridge=0.82085 | item_knn=0.84102 | svdpp=0.83663
+[2026-12-21 15:59:52]   u_cnt 500+    (n= 19633) | final=0.79229 | ridge=0.79347 | item_knn=0.81611 | svdpp=0.81090
+[2026-12-21 15:59:52] 
+=== Error Analysis: By Item Train Count (Cold-Start Analysis) ===
+[2026-12-21 15:59:52]   item  Cold (0) (n=    45) | final=0.98643 | ridge=1.00803 | bias=1.08606 | gbdt=1.00042
+[2026-12-21 15:59:52]   item  1-4      (n=   256) | final=0.98969 | ridge=1.00506 | bias=1.10103 | gbdt=1.02178
+[2026-12-21 15:59:52]   item  5-19     (n=  1937) | final=0.98806 | ridge=0.99294 | bias=1.05982 | gbdt=0.99949
+[2026-12-21 15:59:52]   item  20-49    (n=  5553) | final=0.88413 | ridge=0.88816 | bias=0.96964 | gbdt=0.91663
+[2026-12-21 15:59:52]   item  50-99    (n= 10592) | final=0.86302 | ridge=0.86425 | bias=0.93527 | gbdt=0.89382
+[2026-12-21 15:59:52]   item  100-499  (n= 74578) | final=0.83589 | ridge=0.83715 | bias=0.90679 | gbdt=0.87277
+[2026-12-21 15:59:52]   item  500+     (n= 67066) | final=0.81167 | ridge=0.81338 | bias=0.89267 | gbdt=0.86091
+[2026-12-21 15:59:52] 
+=== Error Analysis: By Day Gap (day - user_train_max_day) ===
+[2026-12-21 15:59:52]   gap 0 (same day) (n=133307) | ridge=0.83193 (bias=-0.0077) | final=0.83037 (bias=-0.0022)
+[2026-12-21 15:59:52]   gap 1            (n=  5277) | ridge=0.85167 (bias=+0.0620) | final=0.84780 (bias=+0.0435)
+[2026-12-21 15:59:52]   gap 2-7          (n=  6096) | ridge=0.84117 (bias=+0.0719) | final=0.83630 (bias=+0.0448)
+[2026-12-21 15:59:52]   gap 8-30         (n=  5095) | ridge=0.83515 (bias=+0.0387) | final=0.83258 (bias=+0.0190)
+[2026-12-21 15:59:52]   gap 31-180       (n=  7489) | ridge=0.83755 (bias=+0.0110) | final=0.83902 (bias=-0.0056)
+[2026-12-21 15:59:52]   gap 181+         (n=  2763) | ridge=0.83581 (bias=-0.0033) | final=0.83599 (bias=-0.0184)
+[2026-12-21 15:59:55] DONE ensemble_and_eval in 40.9s | saved CSVs & 6 figures to C:\Users\a4438\.gemini\antigravity\scratch\movie_rating_kaggle\outputs

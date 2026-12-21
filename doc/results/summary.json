@@ -1,0 +1,79 @@
+{
+  "models": [
+    "bias",
+    "slope_one",
+    "user_knn",
+    "gbdt",
+    "ease",
+    "item_knn",
+    "als_mf",
+    "svdpp"
+  ],
+  "labels": [
+    "Bias Baseline",
+    "Weighted Slope One",
+    "UserKNN",
+    "GBDT (HistGBM)",
+    "EASE^R (Implicit)",
+    "ItemKNN",
+    "WR-ALS (MF)",
+    "Meta-SVD++ (Neural)"
+  ],
+  "global_mean_rmse": 1.1100667457563338,
+  "best_single_model": "Meta-SVD++ (Neural)",
+  "best_single_rmse": 0.8459793280334268,
+  "fusion_results": [
+    {
+      "name": "Equal Average",
+      "rmse": 0.857301906347219,
+      "mae": 0.6742783604909728
+    },
+    {
+      "name": "NNLS Weighted Avg",
+      "rmse": 0.839757612504028,
+      "mae": 0.65932943655294
+    },
+    {
+      "name": "Ridge Linear Stack",
+      "rmse": 0.8333773725525861,
+      "mae": 0.6520067600569046
+    },
+    {
+      "name": "Context-Aware GBDT Stack",
+      "rmse": 0.8320882292050361,
+      "mae": 0.6520997214204407
+    },
+    {
+      "name": "Hybrid Ridge+Stack (a=0.70)",
+      "rmse": 0.8317477025269867,
+      "mae": 0.6516285651519076
+    }
+  ],
+  "best_fusion_name": "Hybrid Ridge+Stack (a=0.70)",
+  "best_fusion_rmse": 0.8317477025269867,
+  "best_blend_alpha": 0.7000000000000001,
+  "ridge_alpha": 1.0,
+  "ridge_intercept_mean": -0.15742814484535267,
+  "ridge_weights_mean": {
+    "bias": -0.5004917278803889,
+    "slope_one": 0.01590821422051584,
+    "user_knn": 0.044776292083711686,
+    "gbdt": 0.28271244051093486,
+    "ease": 0.11726783929040119,
+    "item_knn": 0.40080560592948195,
+    "als_mf": 0.2138977426272608,
+    "svdpp": 0.4580626877487723
+  },
+  "nnls_weights_mean": {
+    "bias": 8.997198065130587e-18,
+    "slope_one": 4.9843685211832805e-18,
+    "user_knn": 4.937641684531594e-18,
+    "gbdt": 0.022710456107214488,
+    "ease": 5.122595634255559e-18,
+    "item_knn": 0.3774676178876731,
+    "als_mf": 3.4401697939375844e-17,
+    "svdpp": 0.5998219260051124
+  },
+  "n_val": 160027,
+  "n_train_inner": 640166
+}

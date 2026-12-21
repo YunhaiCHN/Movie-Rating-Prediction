@@ -1,0 +1,29 @@
+[2026-12-21 15:18:18] === Model 2: Weighted Slope One (residual) Tuning ===
+[2026-12-21 15:18:28]   shrink=10.0, wp=1.0, alpha=0.85 -> val RMSE = 0.901021
+[2026-12-21 15:18:35]   shrink=10.0, wp=1.0, alpha=0.95 -> val RMSE = 0.900945
+[2026-12-21 15:18:41]   shrink=10.0, wp=1.0, alpha=1.0 -> val RMSE = 0.900971
+[2026-12-21 15:18:48]   shrink=10.0, wp=1.5, alpha=0.85 -> val RMSE = 0.901020
+[2026-12-21 15:18:54]   shrink=10.0, wp=1.5, alpha=0.95 -> val RMSE = 0.901432
+[2026-12-21 15:19:00]   shrink=10.0, wp=1.5, alpha=1.0 -> val RMSE = 0.901739
+[2026-12-21 15:19:07]   shrink=10.0, wp=2.0, alpha=0.85 -> val RMSE = 0.901992
+[2026-12-21 15:19:13]   shrink=10.0, wp=2.0, alpha=0.95 -> val RMSE = 0.903058
+[2026-12-21 15:19:19]   shrink=10.0, wp=2.0, alpha=1.0 -> val RMSE = 0.903733
+[2026-12-21 15:19:25]   shrink=25.0, wp=1.0, alpha=0.85 -> val RMSE = 0.901393
+[2026-12-21 15:19:31]   shrink=25.0, wp=1.0, alpha=0.95 -> val RMSE = 0.901287
+[2026-12-21 15:19:37]   shrink=25.0, wp=1.0, alpha=1.0 -> val RMSE = 0.901292
+[2026-12-21 15:19:43]   shrink=25.0, wp=1.5, alpha=0.85 -> val RMSE = 0.901363
+[2026-12-21 15:19:49]   shrink=25.0, wp=1.5, alpha=0.95 -> val RMSE = 0.901743
+[2026-12-21 15:19:56]   shrink=25.0, wp=1.5, alpha=1.0 -> val RMSE = 0.902029
+[2026-12-21 15:20:02]   shrink=25.0, wp=2.0, alpha=0.85 -> val RMSE = 0.902313
+[2026-12-21 15:20:09]   shrink=25.0, wp=2.0, alpha=0.95 -> val RMSE = 0.903347
+[2026-12-21 15:20:16]   shrink=25.0, wp=2.0, alpha=1.0 -> val RMSE = 0.904001
+[2026-12-21 15:20:22]   shrink=50.0, wp=1.0, alpha=0.85 -> val RMSE = 0.901753
+[2026-12-21 15:20:28]   shrink=50.0, wp=1.0, alpha=0.95 -> val RMSE = 0.901647
+[2026-12-21 15:20:36]   shrink=50.0, wp=1.0, alpha=1.0 -> val RMSE = 0.901648
+[2026-12-21 15:20:44]   shrink=50.0, wp=1.5, alpha=0.85 -> val RMSE = 0.901706
+[2026-12-21 15:20:53]   shrink=50.0, wp=1.5, alpha=0.95 -> val RMSE = 0.902086
+[2026-12-21 15:21:02]   shrink=50.0, wp=1.5, alpha=1.0 -> val RMSE = 0.902368
+[2026-12-21 15:21:10]   shrink=50.0, wp=2.0, alpha=0.85 -> val RMSE = 0.902649
+[2026-12-21 15:21:18]   shrink=50.0, wp=2.0, alpha=0.95 -> val RMSE = 0.903681
+[2026-12-21 15:21:27]   shrink=50.0, wp=2.0, alpha=1.0 -> val RMSE = 0.904331
+[2026-12-21 15:21:27] DONE slope_one in 192.2s | best val RMSE = 0.900945 | params={'shrink': 10.0, 'weight_power': 1.0, 'dev_alpha': 0.95}

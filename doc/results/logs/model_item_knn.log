@@ -1,0 +1,9 @@
+[2026-12-21 15:19:34] === Model 3: ItemKNN (residual shrunk cosine) Tuning ===
+[2026-12-21 15:19:38]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': False, 'top_k': 25, 'sim_power': 1.0, 'denom_shrink': 0.05, 'alpha': 1.0} -> val RMSE = 0.866260
+[2026-12-21 15:19:41]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': False, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.0} -> val RMSE = 0.863434
+[2026-12-21 15:20:03]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': True, 'top_k': 25, 'sim_power': 1.0, 'denom_shrink': 0.05, 'alpha': 1.0} -> val RMSE = 0.859643
+[2026-12-21 15:20:05]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': True, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.0} -> val RMSE = 0.857742
+[2026-12-21 15:25:26]   FINE BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': True, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 0.95} -> val RMSE = 0.857456
+[2026-12-21 15:25:29]   FINE BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': True, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.0} -> val RMSE = 0.856913
+[2026-12-21 15:25:33]   FINE BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': True, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.08} -> val RMSE = 0.856498
+[2026-12-21 15:27:01] DONE item_knn in 455.0s | best val RMSE = 0.856498

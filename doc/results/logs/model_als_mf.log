@@ -1,0 +1,17 @@
+[2026-12-21 15:22:19] === Model 6: WR-ALS Matrix Factorization Tuning ===
+[2026-12-21 15:30:52]   WR-ALS rank=16, reg_f=0.055 -> val RMSE = 0.870880 (512.8s)
+[2026-12-21 15:41:18] === Model 6: Fast WR-ALS Matrix Factorization Tuning (1-thread BLAS) ===
+[2026-12-21 15:41:34]   WR-ALS rank=16, reg_f=0.065, f0=0.0 -> val RMSE = 0.866241 (15.8s)
+[2026-12-21 15:41:49]   WR-ALS rank=16, reg_f=0.085, f0=0.0 -> val RMSE = 0.862903 (15.2s)
+[2026-12-21 15:42:09]   WR-ALS rank=24, reg_f=0.085, f0=0.0 -> val RMSE = 0.863657 (19.3s)
+[2026-12-21 15:42:28]   WR-ALS rank=24, reg_f=0.105, f0=0.0 -> val RMSE = 0.866165 (19.5s)
+[2026-12-21 15:42:52]   WR-ALS rank=32, reg_f=0.095, f0=0.0 -> val RMSE = 0.864438 (23.5s)
+[2026-12-21 15:43:15]   WR-ALS rank=32, reg_f=0.115, f0=0.0 -> val RMSE = 0.869129 (23.0s)
+[2026-12-21 15:43:46]   WR-ALS rank=48, reg_f=0.110, f0=0.0 -> val RMSE = 0.867238 (31.2s)
+[2026-12-21 15:44:17]   WR-ALS rank=48, reg_f=0.135, f0=0.0 -> val RMSE = 0.877183 (31.1s)
+[2026-12-21 15:44:41]   WR-ALS rank=32, reg_f=0.090, f0=2.0 -> val RMSE = 0.863514 (23.8s)
+[2026-12-21 15:45:12]   WR-ALS rank=48, reg_f=0.100, f0=3.0 -> val RMSE = 0.869184 (31.6s)
+[2026-12-21 15:45:53]   WR-ALS rank=64, reg_f=0.120, f0=3.0 -> val RMSE = 0.879681 (40.8s)
+[2026-12-21 15:46:33]   WR-ALS rank=64, reg_f=0.145, f0=3.0 -> val RMSE = 0.891185 (40.1s)
+[2026-12-21 15:47:28]   3-seed avg best WR-ALS -> val RMSE = 0.860009
+[2026-12-21 15:47:28] DONE als_mf in 377.1s | best val RMSE = 0.860009

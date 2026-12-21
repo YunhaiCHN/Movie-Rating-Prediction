@@ -1,0 +1,14 @@
+[2026-12-21 15:28:42] === ItemKNN v2: Full-Norm Shrunk Cosine (focused grid) ===
+[2026-12-21 15:28:52]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 12, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.862509
+[2026-12-21 15:28:57]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 12, 'sim_power': 2.0, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.860045
+[2026-12-21 15:29:13]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 18, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.858108
+[2026-12-21 15:29:19]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 18, 'sim_power': 2.0, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.857639
+[2026-12-21 15:29:30]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 25, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.856348
+[2026-12-21 15:29:52]   NEW BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.08, 'only_positive': True} -> val RMSE = 0.855977
+[2026-12-21 15:33:46] === ItemKNN v2: Common-Rater Pearson + Significance Shrinking ===
+[2026-12-21 15:38:46]   FINE BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.1, 'only_positive': True} -> val RMSE = 0.855844
+[2026-12-21 15:38:51]   FINE BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.15, 'only_positive': True} -> val RMSE = 0.855645
+[2026-12-21 15:38:57]   FINE BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.02, 'alpha': 1.2, 'only_positive': True} -> val RMSE = 0.855639
+[2026-12-21 15:39:19]   FINE BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.15, 'only_positive': True} -> val RMSE = 0.855526
+[2026-12-21 15:39:24]   FINE BEST {'mode': 'full', 'shrink': 0.0, 'beta': 0.0, 'top_k': 35, 'sim_power': 1.5, 'denom_shrink': 0.05, 'alpha': 1.2, 'only_positive': True} -> val RMSE = 0.855102
+[2026-12-21 15:39:53] DONE item_knn_v2 in 695.8s | best val RMSE = 0.855102

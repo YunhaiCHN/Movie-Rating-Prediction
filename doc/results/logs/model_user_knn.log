@@ -1,0 +1,10 @@
+[2026-12-21 15:20:01] === Model 4: UserKNN (residual shrunk cosine) Tuning ===
+[2026-12-21 15:20:09]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': False, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.1, 'alpha': 1.0} -> val RMSE = 0.877940
+[2026-12-21 15:20:21]   NEW BEST {'shrink': 10.0, 'beta': 0.0, 'only_positive': False, 'top_k': 80, 'sim_power': 1.0, 'denom_shrink': 0.1, 'alpha': 1.0} -> val RMSE = 0.876846
+[2026-12-21 15:21:45]   NEW BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': False, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.1, 'alpha': 1.0} -> val RMSE = 0.875571
+[2026-12-21 15:22:01]   NEW BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': False, 'top_k': 80, 'sim_power': 1.0, 'denom_shrink': 0.1, 'alpha': 1.0} -> val RMSE = 0.875184
+[2026-12-21 15:22:35]   NEW BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': True, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.1, 'alpha': 1.0} -> val RMSE = 0.875056
+[2026-12-21 15:25:12]   FINE BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': True, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.05, 'alpha': 1.0} -> val RMSE = 0.874909
+[2026-12-21 15:25:15]   FINE BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': True, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.05, 'alpha': 1.08} -> val RMSE = 0.874367
+[2026-12-21 15:25:19]   FINE BEST {'shrink': 10.0, 'beta': 20.0, 'only_positive': True, 'top_k': 40, 'sim_power': 1.0, 'denom_shrink': 0.05, 'alpha': 1.15} -> val RMSE = 0.874156
+[2026-12-21 15:26:57] DONE user_knn in 424.9s | best val RMSE = 0.874156

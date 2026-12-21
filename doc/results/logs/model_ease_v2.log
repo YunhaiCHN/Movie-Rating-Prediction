@@ -1,0 +1,30 @@
+[2026-12-21 15:26:16] === Model 5 (v2): Properly-Scaled Residual EASE^R & Implicit-EASE^R ===
+[2026-12-21 15:26:25]   pure lam=   200 | alpha_opt=1.996 -> val RMSE = 0.885960
+[2026-12-21 15:26:34]   pure lam=   400 | alpha_opt=2.407 -> val RMSE = 0.881007
+[2026-12-21 15:26:43]   pure lam=   700 | alpha_opt=2.861 -> val RMSE = 0.877305
+[2026-12-21 15:26:53]   pure lam=  1100 | alpha_opt=3.343 -> val RMSE = 0.874875
+[2026-12-21 15:27:03]   pure lam=  1600 | alpha_opt=3.854 -> val RMSE = 0.873406
+[2026-12-21 15:27:11]   pure lam=  2400 | alpha_opt=4.570 -> val RMSE = 0.872439
+[2026-12-21 15:27:18]   pure lam=  3500 | alpha_opt=5.457 -> val RMSE = 0.872088
+[2026-12-21 15:27:18] --- Implicit-Augmented EASE^R (Closed-Form Linear SVD++) ---
+[2026-12-21 15:27:48]   imp lam=   300, imp_w=0.20 | alpha_opt=2.294 -> val RMSE = 0.881901
+[2026-12-21 15:28:18]   imp lam=   300, imp_w=0.40 | alpha_opt=2.392 -> val RMSE = 0.881016
+[2026-12-21 15:28:50]   imp lam=   300, imp_w=0.70 | alpha_opt=2.411 -> val RMSE = 0.882177
+[2026-12-21 15:29:21]   imp lam=   600, imp_w=0.20 | alpha_opt=2.770 -> val RMSE = 0.877219
+[2026-12-21 15:29:51]   imp lam=   600, imp_w=0.40 | alpha_opt=2.836 -> val RMSE = 0.876185
+[2026-12-21 15:30:21]   imp lam=   600, imp_w=0.70 | alpha_opt=2.829 -> val RMSE = 0.876865
+[2026-12-21 15:30:55]   imp lam=  1000, imp_w=0.20 | alpha_opt=3.255 -> val RMSE = 0.874396
+[2026-12-21 15:31:26]   imp lam=  1000, imp_w=0.40 | alpha_opt=3.288 -> val RMSE = 0.873327
+[2026-12-21 15:31:47]   imp lam=  1000, imp_w=0.70 | alpha_opt=3.238 -> val RMSE = 0.873700
+[2026-12-21 15:32:06]   imp lam=  1600, imp_w=0.20 | alpha_opt=3.849 -> val RMSE = 0.872605
+[2026-12-21 15:32:29]   imp lam=  1600, imp_w=0.40 | alpha_opt=3.836 -> val RMSE = 0.871585
+[2026-12-21 15:32:58]   imp lam=  1600, imp_w=0.70 | alpha_opt=3.716 -> val RMSE = 0.871801
+[2026-12-21 15:33:35]   imp lam=  2500, imp_w=0.20 | alpha_opt=4.606 -> val RMSE = 0.871740
+[2026-12-21 15:34:07]   imp lam=  2500, imp_w=0.40 | alpha_opt=4.526 -> val RMSE = 0.870873
+[2026-12-21 15:34:37]   imp lam=  2500, imp_w=0.70 | alpha_opt=4.293 -> val RMSE = 0.871094
+[2026-12-21 15:35:06]   density-scale user_pow=-0.30 | alpha_opt=5.774 -> val RMSE = 0.870066
+[2026-12-21 15:35:06]   density-scale user_pow=-0.20 | alpha_opt=5.432 -> val RMSE = 0.869892
+[2026-12-21 15:35:06]   density-scale user_pow=-0.10 | alpha_opt=5.004 -> val RMSE = 0.870179
+[2026-12-21 15:35:06]   density-scale user_pow=+0.00 | alpha_opt=4.526 -> val RMSE = 0.870873
+[2026-12-21 15:35:06]   density-scale user_pow=+0.10 | alpha_opt=4.027 -> val RMSE = 0.871894
+[2026-12-21 15:35:06] DONE ease_v2 in 554.3s | best val RMSE = 0.869892 | params={'lam': 2500.0, 'use_implicit': True, 'imp_weight': 0.4, 'alpha': 5.4315, 'user_pow': -0.2}

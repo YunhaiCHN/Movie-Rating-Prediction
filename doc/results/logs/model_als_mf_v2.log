@@ -1,0 +1,16 @@
+[2026-12-21 15:48:12] === WR-ALS v2: Focused High-Accuracy Grid (n_iter=25) ===
+[2026-12-21 15:48:28]   WR-ALS rank=10, reg_f=0.065, f0=0.0 -> val RMSE = 0.863229 (15.9s)
+[2026-12-21 15:48:44]   WR-ALS rank=10, reg_f=0.080, f0=0.0 -> val RMSE = 0.862326 (15.9s)
+[2026-12-21 15:49:08]   WR-ALS rank=14, reg_f=0.075, f0=0.0 -> val RMSE = 0.863540 (24.7s)
+[2026-12-21 15:49:33]   WR-ALS rank=14, reg_f=0.090, f0=0.0 -> val RMSE = 0.863555 (25.2s)
+[2026-12-21 15:49:58]   WR-ALS rank=18, reg_f=0.080, f0=0.0 -> val RMSE = 0.863214 (24.8s)
+[2026-12-21 15:50:23]   WR-ALS rank=18, reg_f=0.095, f0=0.0 -> val RMSE = 0.863877 (24.8s)
+[2026-12-21 15:50:50]   WR-ALS rank=24, reg_f=0.085, f0=0.0 -> val RMSE = 0.863247 (27.0s)
+[2026-12-21 15:51:17]   WR-ALS rank=24, reg_f=0.075, f0=1.5 -> val RMSE = 0.860408 (27.0s)
+[2026-12-21 15:51:49]   WR-ALS rank=32, reg_f=0.085, f0=1.5 -> val RMSE = 0.862054 (31.8s)
+[2026-12-21 15:52:21]   WR-ALS rank=32, reg_f=0.075, f0=3.0 -> val RMSE = 0.860696 (32.4s)
+[2026-12-21 15:53:04]   WR-ALS rank=48, reg_f=0.075, f0=4.0 -> val RMSE = 0.861205 (42.5s)
+[2026-12-21 15:53:58]   WR-ALS rank=64, reg_f=0.075, f0=5.0 -> val RMSE = 0.862812 (54.3s)
+[2026-12-21 15:56:14]   5-seed avg best WR-ALS {'rank': 24, 'reg_f': 0.075, 'reg_f0': 1.5, 'reg_u_b': 5.0, 'reg_i_b': 10.0, 'prior_reg': 3.0, 'n_iter': 25} -> val RMSE = 0.857993
+[2026-12-21 15:56:14] UPDATED als_mf -> 0.857993 (beat v1 0.860009)
+[2026-12-21 15:56:14] DONE als_mf_v2 in 489.1s

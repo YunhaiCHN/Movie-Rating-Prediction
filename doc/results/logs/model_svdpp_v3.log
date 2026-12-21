@@ -1,0 +1,20 @@
+[2026-12-21 15:48:47] === Meta-SVD++ v3: Fast Cosine-Annealed Tuning (2.9s/epoch!) ===
+[2026-12-21 15:48:47] Testing {'k': 64, 'lr': 0.004, 'lam_b': 0.002, 'lam_f': 0.055, 'lam_y': 0.055, 'lam_m': 0.07, 'epochs': 16}
+[2026-12-21 15:49:41]   => best val RMSE = 0.848006 at epoch 16/16
+[2026-12-21 15:49:41] Testing {'k': 64, 'lr': 0.004, 'lam_b': 0.002, 'lam_f': 0.07, 'lam_y': 0.07, 'lam_m': 0.09, 'epochs': 18}
+[2026-12-21 15:50:32]   => best val RMSE = 0.848892 at epoch 18/18
+[2026-12-21 15:50:32] Testing {'k': 64, 'lr': 0.004, 'lam_b': 0.003, 'lam_f': 0.085, 'lam_y': 0.085, 'lam_m': 0.11, 'epochs': 18}
+[2026-12-21 15:51:23]   => best val RMSE = 0.851916 at epoch 18/18
+[2026-12-21 15:51:23] Testing {'k': 96, 'lr': 0.0035, 'lam_b': 0.002, 'lam_f': 0.075, 'lam_y': 0.075, 'lam_m': 0.1, 'epochs': 18}
+[2026-12-21 15:52:23]   => best val RMSE = 0.848674 at epoch 18/18
+[2026-12-21 15:52:23] Testing {'k': 96, 'lr': 0.0035, 'lam_b': 0.002, 'lam_f': 0.095, 'lam_y': 0.095, 'lam_m': 0.12, 'epochs': 20}
+[2026-12-21 15:53:30]   => best val RMSE = 0.851969 at epoch 20/20
+[2026-12-21 15:53:30] Running 5-seed ensemble on best config: {'k': 64, 'lr': 0.004, 'lam_b': 0.002, 'lam_f': 0.055, 'lam_y': 0.055, 'lam_m': 0.07, 'epochs': 16}
+[2026-12-21 15:54:16]   seed=42 val RMSE = 0.848006 at epoch 16
+[2026-12-21 15:55:00]   seed=101 val RMSE = 0.847947 at epoch 16
+[2026-12-21 15:55:46]   seed=202 val RMSE = 0.847248 at epoch 16
+[2026-12-21 15:56:33]   seed=1024 val RMSE = 0.848013 at epoch 16
+[2026-12-21 15:57:18]   seed=2026 val RMSE = 0.847641 at epoch 16
+[2026-12-21 15:57:18]   5-seed avg val RMSE = 0.845979
+[2026-12-21 15:57:18] UPDATED svdpp -> 0.845979 (beat v2 0.846331)
+[2026-12-21 15:57:18] DONE svdpp_v3 in 515.1s

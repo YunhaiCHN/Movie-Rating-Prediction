@@ -1,0 +1,45 @@
+[2026-12-21 15:20:30] === Model 5a: Pure Residual EASE^R Tuning ===
+[2026-12-21 15:20:34]   pure lam=150.0, alpha=1.0 -> val RMSE = 0.892620
+[2026-12-21 15:20:39]   pure lam=150.0, alpha=1.15 -> val RMSE = 0.891188
+[2026-12-21 15:20:44]   pure lam=150.0, alpha=1.25 -> val RMSE = 0.890379
+[2026-12-21 15:20:48]   pure lam=250.0, alpha=1.0 -> val RMSE = 0.891397
+[2026-12-21 15:20:53]   pure lam=250.0, alpha=1.15 -> val RMSE = 0.889686
+[2026-12-21 15:20:58]   pure lam=250.0, alpha=1.25 -> val RMSE = 0.888677
+[2026-12-21 15:21:03]   pure lam=400.0, alpha=1.0 -> val RMSE = 0.890810
+[2026-12-21 15:21:07]   pure lam=400.0, alpha=1.15 -> val RMSE = 0.888892
+[2026-12-21 15:21:12]   pure lam=400.0, alpha=1.25 -> val RMSE = 0.887730
+[2026-12-21 15:21:17]   pure lam=600.0, alpha=1.0 -> val RMSE = 0.890854
+[2026-12-21 15:21:21]   pure lam=600.0, alpha=1.15 -> val RMSE = 0.888826
+[2026-12-21 15:21:26]   pure lam=600.0, alpha=1.25 -> val RMSE = 0.887572
+[2026-12-21 15:21:30]   pure lam=900.0, alpha=1.0 -> val RMSE = 0.891475
+[2026-12-21 15:21:34]   pure lam=900.0, alpha=1.15 -> val RMSE = 0.889416
+[2026-12-21 15:21:38]   pure lam=900.0, alpha=1.25 -> val RMSE = 0.888124
+[2026-12-21 15:21:42]   pure lam=1300.0, alpha=1.0 -> val RMSE = 0.892533
+[2026-12-21 15:21:46]   pure lam=1300.0, alpha=1.15 -> val RMSE = 0.890522
+[2026-12-21 15:21:49]   pure lam=1300.0, alpha=1.25 -> val RMSE = 0.889246
+[2026-12-21 15:21:49] === Model 5b: Implicit-Augmented EASE^R (Closed-form Linear SVD++) Tuning ===
+[2026-12-21 15:22:05]   imp lam=300.0, imp_w=0.15, alpha=1.0 -> val RMSE = 0.890867
+[2026-12-21 15:22:05]   imp lam=300.0, imp_w=0.15, alpha=1.15 -> val RMSE = 0.889011
+[2026-12-21 15:22:05]   imp lam=300.0, imp_w=0.15, alpha=1.25 -> val RMSE = 0.887899
+[2026-12-21 15:22:21]   imp lam=300.0, imp_w=0.3, alpha=1.0 -> val RMSE = 0.890716
+[2026-12-21 15:22:21]   imp lam=300.0, imp_w=0.3, alpha=1.15 -> val RMSE = 0.888804
+[2026-12-21 15:22:21]   imp lam=300.0, imp_w=0.3, alpha=1.25 -> val RMSE = 0.887650
+[2026-12-21 15:22:38]   imp lam=500.0, imp_w=0.15, alpha=1.0 -> val RMSE = 0.890553
+[2026-12-21 15:22:38]   imp lam=500.0, imp_w=0.15, alpha=1.15 -> val RMSE = 0.888520
+[2026-12-21 15:22:38]   imp lam=500.0, imp_w=0.15, alpha=1.25 -> val RMSE = 0.887273
+[2026-12-21 15:22:54]   imp lam=500.0, imp_w=0.3, alpha=1.0 -> val RMSE = 0.890328
+[2026-12-21 15:22:54]   imp lam=500.0, imp_w=0.3, alpha=1.15 -> val RMSE = 0.888248
+[2026-12-21 15:22:54]   imp lam=500.0, imp_w=0.3, alpha=1.25 -> val RMSE = 0.886967
+[2026-12-21 15:23:11]   imp lam=800.0, imp_w=0.15, alpha=1.0 -> val RMSE = 0.891032
+[2026-12-21 15:23:11]   imp lam=800.0, imp_w=0.15, alpha=1.15 -> val RMSE = 0.888935
+[2026-12-21 15:23:11]   imp lam=800.0, imp_w=0.15, alpha=1.25 -> val RMSE = 0.887625
+[2026-12-21 15:23:27]   imp lam=800.0, imp_w=0.3, alpha=1.0 -> val RMSE = 0.890748
+[2026-12-21 15:23:27]   imp lam=800.0, imp_w=0.3, alpha=1.15 -> val RMSE = 0.888607
+[2026-12-21 15:23:27]   imp lam=800.0, imp_w=0.3, alpha=1.25 -> val RMSE = 0.887266
+[2026-12-21 15:23:44]   imp lam=1200.0, imp_w=0.15, alpha=1.0 -> val RMSE = 0.892070
+[2026-12-21 15:23:44]   imp lam=1200.0, imp_w=0.15, alpha=1.15 -> val RMSE = 0.890008
+[2026-12-21 15:23:44]   imp lam=1200.0, imp_w=0.15, alpha=1.25 -> val RMSE = 0.888703
+[2026-12-21 15:24:00]   imp lam=1200.0, imp_w=0.3, alpha=1.0 -> val RMSE = 0.891746
+[2026-12-21 15:24:00]   imp lam=1200.0, imp_w=0.3, alpha=1.15 -> val RMSE = 0.889640
+[2026-12-21 15:24:00]   imp lam=1200.0, imp_w=0.3, alpha=1.25 -> val RMSE = 0.888307
+[2026-12-21 15:24:00] DONE ease in 221.0s | best val RMSE = 0.886967 | params={'lam': 500.0, 'use_implicit': True, 'imp_weight': 0.3, 'alpha': 1.25}

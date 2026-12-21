@@ -1,0 +1,23 @@
+# Course data and generated artifacts
+/data/*
+!/data/README.md
+/outputs/*
+!/outputs/.gitkeep
+/cache/*
+*.npy
+*.pkl
+*.npz
+*.joblib
+*.pt
+*.pth
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db

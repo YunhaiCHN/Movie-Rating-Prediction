@@ -1,0 +1,4 @@
+[2026-12-21 15:17:54] === Model 1: Bias Baseline Tuning ===
+[2026-12-21 15:17:54] No content prior (reg_u=5, reg_i=10): val RMSE = 0.908220
+[2026-12-21 15:17:58]   NEW BEST {'reg_u': 3.0, 'reg_i': 5.0, 'prior_reg': 1.0, 'prior_alpha': 50.0} -> val RMSE = 0.907497
+[2026-12-21 15:18:49] DONE bias in 58.3s | best val RMSE = 0.907497

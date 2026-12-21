@@ -1,0 +1,19 @@
+[2026-12-21 16:00:39] === RETRAINING ALL 8 BASE MODELS ON FULL train.csv (800,193 rows) ===
+[2026-12-21 16:00:40]   [1/8] bias       done (1.3s) | mean=3.4901 std=0.6628
+[2026-12-21 16:00:55]   [2/8] slope_one  done (14.7s) | mean=3.4800 std=0.6799
+[2026-12-21 16:01:07]   [3/8] user_knn   done (12.1s) | mean=3.5061 std=0.7408
+[2026-12-21 16:01:12]   [4/8] item_knn   done (5.2s) | mean=3.5160 std=0.7270
+[2026-12-21 16:02:07]   [5/8] ease       done (54.9s) | mean=3.5256 std=0.7061
+[2026-12-21 16:04:02]   [6/8] als_mf     done (114.9s) | mean=3.4927 std=0.6807
+[2026-12-21 16:09:03]   [7/8] gbdt       done (301.5s) | mean=3.4710 std=0.7115
+[2026-12-21 16:15:51]   [8/8] svdpp      done (407.2s) | mean=3.4708 std=0.7045
+[2026-12-21 16:15:51] 
+=== FITTING VALIDATED FUSION PIPELINE & PREDICTING test.csv ===
+[2026-12-21 16:15:51] Full-val Ridge intercept=-0.157555 | weights={'bias': -0.5006, 'slope_one': 0.016, 'user_knn': 0.0448, 'gbdt': 0.2828, 'ease': 0.1172, 'item_knn': 0.4009, 'als_mf': 0.214, 'svdpp': 0.4579}
+[2026-12-21 16:18:17] Applied Hybrid Ridge+Stack (a=0.70): p_ridge mean=3.4494, p_stack mean=3.4426, p_final mean=3.4446
+[2026-12-21 16:18:17] 
+SAVED & VERIFIED C:\Users\a4438\.gemini\antigravity\scratch\movie_rating_kaggle\submission.csv
+[2026-12-21 16:18:17]   rows=200016 | min=1.00000 | mean=3.44462 | std=0.75651 | max=5.00000
+[2026-12-21 16:18:17]   clipped_at_1=289 | clipped_at_5=68
+[2026-12-21 16:18:17]   val_target_mean=3.58480 | full_train_mean=3.61722
+[2026-12-21 16:18:17] TOTAL PIPELINE TIME: 1062.3s
