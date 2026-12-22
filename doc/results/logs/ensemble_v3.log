@@ -1,0 +1,90 @@
+[2026-12-22 14:36:07] === v3 Ensemble: Loaded 9 base models: ['bias', 'slope_one', 'user_knn', 'gbdt', 'ease', 'item_knn', 'als_mf', 'bellkor', 'svdpp'] ===
+[2026-12-22 14:36:07]   Bias Baseline            | RMSE=0.907497 | MAE=0.715921 | mean=3.6104 | std=0.6289
+[2026-12-22 14:36:07]   Weighted Slope One       | RMSE=0.900945 | MAE=0.709906 | mean=3.6079 | std=0.6438
+[2026-12-22 14:36:07]   UserKNN                  | RMSE=0.874156 | MAE=0.682346 | mean=3.6423 | std=0.7050
+[2026-12-22 14:36:07]   GBDT (HistGBM)           | RMSE=0.869845 | MAE=0.683557 | mean=3.6024 | std=0.6817
+[2026-12-22 14:36:07]   EASE^R (Implicit)        | RMSE=0.863858 | MAE=0.672092 | mean=3.6653 | std=0.7024
+[2026-12-22 14:36:07]   ItemKNN (Recency)        | RMSE=0.852667 | MAE=0.663062 | mean=3.6386 | std=0.7122
+[2026-12-22 14:36:07]   WR-ALS (Multi-Rank)      | RMSE=0.855301 | MAE=0.672129 | mean=3.6157 | std=0.6628
+[2026-12-22 14:36:07]   BellKor (Obs-Linear)     | RMSE=0.866934 | MAE=0.681532 | mean=3.5937 | std=0.6888
+[2026-12-22 14:36:07]   Meta-SVD++ (Neural)      | RMSE=0.844813 | MAE=0.664133 | mean=3.6030 | std=0.6801
+[2026-12-22 14:36:11] Selected Ridge alpha = 0.1 (OOF RMSE = 0.831022)
+[2026-12-22 14:49:29] 
+=== Fusion Methods (5-fold User-GroupKFold OOF on val) ===
+[2026-12-22 14:49:29]   Equal Average                  | RMSE=0.854071 | MAE=0.671518
+[2026-12-22 14:49:29]   NNLS Weighted Avg              | RMSE=0.837700 | MAE=0.657246
+[2026-12-22 14:49:29]   Ridge Linear Stack             | RMSE=0.831022 | MAE=0.650048
+[2026-12-22 14:49:29]   Expected-Value Clf Stack       | RMSE=0.830644 | MAE=0.650086
+[2026-12-22 14:49:29]   Conf-Aware Dual GBDT Stack     | RMSE=0.828804 | MAE=0.649223
+[2026-12-22 14:49:29]   Hybrid3 (0.20/0.57/0.24)       | RMSE=0.828275 | MAE=0.648723
+[2026-12-22 14:49:29] 
+Best single: Meta-SVD++ (Neural) (0.844813)
+[2026-12-22 14:49:29] Best fusion: Hybrid3 (0.20/0.57/0.24) (0.828275) | gain = +0.016538
+[2026-12-22 14:49:29] 
+=== Ridge Weights (intercept=-0.136505, sum=1.03339) ===
+[2026-12-22 14:49:29]   Bias Baseline            | NNLS=0.0000 | Ridge=-0.4751
+[2026-12-22 14:49:29]   Weighted Slope One       | NNLS=0.0000 | Ridge=+0.0138
+[2026-12-22 14:49:29]   UserKNN                  | NNLS=0.0000 | Ridge=+0.0372
+[2026-12-22 14:49:29]   GBDT (HistGBM)           | NNLS=0.0229 | Ridge=+0.2769
+[2026-12-22 14:49:29]   EASE^R (Implicit)        | NNLS=0.0000 | Ridge=-0.2590
+[2026-12-22 14:49:29]   ItemKNN (Recency)        | NNLS=0.3817 | Ridge=+0.4782
+[2026-12-22 14:49:29]   WR-ALS (Multi-Rank)      | NNLS=0.0000 | Ridge=+0.2032
+[2026-12-22 14:49:29]   BellKor (Obs-Linear)     | NNLS=0.0296 | Ridge=+0.3591
+[2026-12-22 14:49:29]   Meta-SVD++ (Neural)      | NNLS=0.5658 | Ridge=+0.3990
+[2026-12-22 14:49:29] 
+=== Leave-One-Out Ablation (Ridge Linear Stack) ===
+[2026-12-22 14:49:30]   Drop Bias Baseline            -> RMSE=0.832375 (delta=+0.001353)
+[2026-12-22 14:49:30]   Drop Weighted Slope One       -> RMSE=0.831002 (delta=-0.000020)
+[2026-12-22 14:49:30]   Drop UserKNN                  -> RMSE=0.831025 (delta=+0.000004)
+[2026-12-22 14:49:31]   Drop GBDT (HistGBM)           -> RMSE=0.832666 (delta=+0.001644)
+[2026-12-22 14:49:31]   Drop EASE^R (Implicit)        -> RMSE=0.831396 (delta=+0.000375)
+[2026-12-22 14:49:31]   Drop ItemKNN (Recency)        -> RMSE=0.834742 (delta=+0.003720)
+[2026-12-22 14:49:31]   Drop WR-ALS (Multi-Rank)      -> RMSE=0.831524 (delta=+0.000502)
+[2026-12-22 14:49:32]   Drop BellKor (Obs-Linear)     -> RMSE=0.832517 (delta=+0.001496)
+[2026-12-22 14:49:32]   Drop Meta-SVD++ (Neural)      -> RMSE=0.833385 (delta=+0.002363)
+[2026-12-22 14:49:37] DONE ensemble_v3 in 814.8s
+[2026-12-22 14:52:45] === v3 Ensemble: Loaded 9 base models: ['bias', 'slope_one', 'user_knn', 'gbdt', 'ease', 'item_knn', 'als_mf', 'bellkor', 'svdpp'] ===
+[2026-12-22 14:52:45]   Bias Baseline            | RMSE=0.907497 | MAE=0.715921 | mean=3.6104 | std=0.6289
+[2026-12-22 14:52:45]   Weighted Slope One       | RMSE=0.900945 | MAE=0.709906 | mean=3.6079 | std=0.6438
+[2026-12-22 14:52:45]   UserKNN                  | RMSE=0.874156 | MAE=0.682346 | mean=3.6423 | std=0.7050
+[2026-12-22 14:52:45]   GBDT (HistGBM)           | RMSE=0.869845 | MAE=0.683557 | mean=3.6024 | std=0.6817
+[2026-12-22 14:52:45]   EASE^R (Implicit)        | RMSE=0.863858 | MAE=0.672092 | mean=3.6653 | std=0.7024
+[2026-12-22 14:52:45]   ItemKNN (Recency)        | RMSE=0.852667 | MAE=0.663062 | mean=3.6386 | std=0.7122
+[2026-12-22 14:52:45]   WR-ALS (Multi-Rank)      | RMSE=0.855301 | MAE=0.672129 | mean=3.6157 | std=0.6628
+[2026-12-22 14:52:45]   BellKor (Obs-Linear)     | RMSE=0.866934 | MAE=0.681532 | mean=3.5937 | std=0.6888
+[2026-12-22 14:52:45]   Meta-SVD++ (Neural)      | RMSE=0.842491 | MAE=0.662096 | mean=3.5998 | std=0.6851
+[2026-12-22 14:52:48] Selected Ridge alpha = 0.1 (OOF RMSE = 0.830152)
+[2026-12-22 14:57:52] 
+=== Fusion Methods (5-fold User-GroupKFold OOF on val) ===
+[2026-12-22 14:57:52]   Equal Average                  | RMSE=0.853505 | MAE=0.671067
+[2026-12-22 14:57:52]   NNLS Weighted Avg              | RMSE=0.835905 | MAE=0.655763
+[2026-12-22 14:57:52]   Ridge Linear Stack             | RMSE=0.830152 | MAE=0.649218
+[2026-12-22 14:57:52]   Expected-Value Clf Stack       | RMSE=0.829837 | MAE=0.649274
+[2026-12-22 14:57:52]   Conf-Aware Dual GBDT Stack     | RMSE=0.828326 | MAE=0.648842
+[2026-12-22 14:57:52]   Hybrid3 (0.21/0.52/0.27)       | RMSE=0.827724 | MAE=0.648169
+[2026-12-22 14:57:52] 
+Best single: Meta-SVD++ (Neural) (0.842491)
+[2026-12-22 14:57:52] Best fusion: Hybrid3 (0.21/0.52/0.27) (0.827724) | gain = +0.014767
+[2026-12-22 14:57:52] 
+=== Ridge Weights (intercept=-0.144876, sum=1.03613) ===
+[2026-12-22 14:57:52]   Bias Baseline            | NNLS=0.0000 | Ridge=-0.4414
+[2026-12-22 14:57:52]   Weighted Slope One       | NNLS=0.0000 | Ridge=+0.0230
+[2026-12-22 14:57:52]   UserKNN                  | NNLS=0.0000 | Ridge=+0.0349
+[2026-12-22 14:57:52]   GBDT (HistGBM)           | NNLS=0.0164 | Ridge=+0.2515
+[2026-12-22 14:57:52]   EASE^R (Implicit)        | NNLS=0.0000 | Ridge=-0.2519
+[2026-12-22 14:57:52]   ItemKNN (Recency)        | NNLS=0.3626 | Ridge=+0.4673
+[2026-12-22 14:57:52]   WR-ALS (Multi-Rank)      | NNLS=0.0000 | Ridge=+0.1635
+[2026-12-22 14:57:52]   BellKor (Obs-Linear)     | NNLS=0.0258 | Ridge=+0.3424
+[2026-12-22 14:57:52]   Meta-SVD++ (Neural)      | NNLS=0.5952 | Ridge=+0.4467
+[2026-12-22 14:57:52] 
+=== Leave-One-Out Ablation (Ridge Linear Stack) ===
+[2026-12-22 14:57:52]   Drop Bias Baseline            -> RMSE=0.831319 (delta=+0.001168)
+[2026-12-22 14:57:52]   Drop Weighted Slope One       -> RMSE=0.830134 (delta=-0.000018)
+[2026-12-22 14:57:52]   Drop UserKNN                  -> RMSE=0.830154 (delta=+0.000003)
+[2026-12-22 14:57:53]   Drop GBDT (HistGBM)           -> RMSE=0.831499 (delta=+0.001348)
+[2026-12-22 14:57:53]   Drop EASE^R (Implicit)        -> RMSE=0.830507 (delta=+0.000356)
+[2026-12-22 14:57:53]   Drop ItemKNN (Recency)        -> RMSE=0.833705 (delta=+0.003554)
+[2026-12-22 14:57:53]   Drop WR-ALS (Multi-Rank)      -> RMSE=0.830487 (delta=+0.000335)
+[2026-12-22 14:57:53]   Drop BellKor (Obs-Linear)     -> RMSE=0.831511 (delta=+0.001360)
+[2026-12-22 14:57:54]   Drop Meta-SVD++ (Neural)      -> RMSE=0.833385 (delta=+0.003234)
+[2026-12-22 14:57:57] DONE ensemble_v3 in 314.9s

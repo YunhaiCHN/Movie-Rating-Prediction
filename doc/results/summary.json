@@ -7,6 +7,7 @@
     "ease",
     "item_knn",
     "als_mf",
+    "bellkor",
     "svdpp"
   ],
   "labels": [
@@ -15,65 +16,74 @@
     "UserKNN",
     "GBDT (HistGBM)",
     "EASE^R (Implicit)",
-    "ItemKNN",
-    "WR-ALS (MF)",
+    "ItemKNN (Recency)",
+    "WR-ALS (Multi-Rank)",
+    "BellKor (Obs-Linear)",
     "Meta-SVD++ (Neural)"
   ],
-  "global_mean_rmse": 1.1100667457563338,
   "best_single_model": "Meta-SVD++ (Neural)",
-  "best_single_rmse": 0.8448126565635605,
+  "best_single_rmse": 0.8424906818768928,
   "fusion_results": [
     {
       "name": "Equal Average",
-      "rmse": 0.854501524046923,
-      "mae": 0.6717250079087511
+      "rmse": 0.8535049225500271,
+      "mae": 0.6710665357750666
     },
     {
       "name": "NNLS Weighted Avg",
-      "rmse": 0.8377102933831091,
-      "mae": 0.6571364274420267
+      "rmse": 0.8359050952344662,
+      "mae": 0.6557629633134838
     },
     {
       "name": "Ridge Linear Stack",
-      "rmse": 0.8325175110100866,
-      "mae": 0.6512459461902789
+      "rmse": 0.8301516336801176,
+      "mae": 0.6492176846006169
     },
     {
-      "name": "Context-Aware GBDT Stack",
-      "rmse": 0.8316965353965993,
-      "mae": 0.6518852714089466
+      "name": "Expected-Value Clf Stack",
+      "rmse": 0.8298370794847194,
+      "mae": 0.6492744820542444
     },
     {
-      "name": "Hybrid Ridge+Stack (a=0.60)",
-      "rmse": 0.83118239193921,
-      "mae": 0.6511209752288629
+      "name": "Conf-Aware Dual GBDT Stack",
+      "rmse": 0.828326073843612,
+      "mae": 0.6488420925410204
+    },
+    {
+      "name": "Hybrid3 (0.21/0.52/0.27)",
+      "rmse": 0.8277239521163696,
+      "mae": 0.6481693749302179
     }
   ],
-  "best_fusion_name": "Hybrid Ridge+Stack (a=0.60)",
-  "best_fusion_rmse": 0.83118239193921,
-  "best_blend_alpha": 0.6000000000000001,
-  "ridge_alpha": 1.0,
-  "ridge_intercept_mean": -0.15560799911095363,
+  "best_fusion_name": "Hybrid3 (0.21/0.52/0.27)",
+  "best_fusion_rmse": 0.8277239521163696,
+  "ridge_alpha": 0.1,
+  "ridge_intercept_mean": -0.14487584014642357,
   "ridge_weights_mean": {
-    "bias": -0.40677488596949196,
-    "slope_one": 0.023751788503122546,
-    "user_knn": 0.04078488385225176,
-    "gbdt": 0.2694362014423721,
-    "ease": 0.05073485648807704,
-    "item_knn": 0.4115422424032113,
-    "als_mf": 0.197203049032303,
-    "svdpp": 0.4462205182630338
+    "bias": -0.4413614707800644,
+    "slope_one": 0.023036354945334885,
+    "user_knn": 0.034879124768522625,
+    "gbdt": 0.2515402113166744,
+    "ease": -0.25188892362025184,
+    "item_knn": 0.4672738392554077,
+    "als_mf": 0.16352881833260302,
+    "bellkor": 0.3423873888190143,
+    "svdpp": 0.44673671168214313
   },
   "nnls_weights_mean": {
-    "bias": 6.808301924266894e-18,
-    "slope_one": 1.0407565116102872e-19,
-    "user_knn": 1.448923905019622e-17,
-    "gbdt": 0.02959486995666074,
-    "ease": 1.7683512371787135e-18,
-    "item_knn": 0.3947157715440325,
-    "als_mf": 2.168883027143194e-18,
-    "svdpp": 0.5756893584993069
+    "bias": 8.067198258513106e-18,
+    "slope_one": 6.3247482746680825e-18,
+    "user_knn": 1.033615519553145e-17,
+    "gbdt": 0.01640131739416944,
+    "ease": 3.911636193110902e-18,
+    "item_knn": 0.3625605862190394,
+    "als_mf": 1.1751391392827888e-17,
+    "bellkor": 0.025819843930769117,
+    "svdpp": 0.595218252456022
   },
-  "n_val": 160027,
-  "n_train_inner": 640166
+  "hybrid3_weights": [
+    0.21471978997804095,
+    0.5157316202952273,
+    0.2695485897267317
+  ]
 }

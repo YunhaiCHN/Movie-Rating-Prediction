@@ -1,0 +1,19 @@
+[2026-12-22 13:52:50] === Meta-SVD++ v5: CLEAN LOO + Light Time Drift + Capacity (k=128/192) ===
+[2026-12-22 13:55:54]   LOO_only_k128            -> val RMSE = 0.846619 at ep 18/18 (184.0s)
+[2026-12-22 13:59:44]   LOO_time5_k128           -> val RMSE = 0.845351 at ep 18/18 (229.9s)
+[2026-12-22 14:03:31]   NO_LOO_time5_k128        -> val RMSE = 0.845501 at ep 18/18 (227.7s)
+[2026-12-22 14:07:31]   NO_LOO_time2_k128        -> val RMSE = 0.846412 at ep 18/18 (239.1s)
+[2026-12-22 14:15:14]   LOO_time5_k192           -> val RMSE = 0.844581 at ep 18/18 (463.5s)
+[2026-12-22 14:19:28]   NO_LOO_time5_k192        -> val RMSE = 0.844761 at ep 18/18 (253.7s)
+[2026-12-22 14:24:17]   NO_LOO_time5_k128_e22    -> val RMSE = 0.845811 at ep 15/22 (289.2s)
+[2026-12-22 14:24:17] Running 7-seed ensemble on WINNER LOO_time5_k192: {'k': 192, 'lr': 0.0025, 'lam_f': 0.055, 'lam_y': 0.055, 'lam_m': 0.07, 'lam_t': 5.0, 'epochs': 18, 'exclude_self': True, 'use_time_terms': True}
+[2026-12-22 14:29:28]   seed=  42 val RMSE = 0.844581 at ep 18 (311.1s)
+[2026-12-22 14:34:37]   seed= 101 val RMSE = 0.844492 at ep 17 (308.9s)
+[2026-12-22 14:37:51]   seed= 202 val RMSE = 0.844598 at ep 16 (194.0s)
+[2026-12-22 14:41:34]   seed= 303 val RMSE = 0.844298 at ep 17 (223.1s)
+[2026-12-22 14:45:27]   seed= 404 val RMSE = 0.844558 at ep 18 (232.9s)
+[2026-12-22 14:49:33]   seed=1024 val RMSE = 0.844538 at ep 18 (246.0s)
+[2026-12-22 14:52:08]   seed=2026 val RMSE = 0.844386 at ep 16 (154.9s)
+[2026-12-22 14:52:08]   7-seed avg val RMSE = 0.842491 (vs old v3 0.844813)
+[2026-12-22 14:52:08] UPDATED svdpp -> 0.842491
+[2026-12-22 14:52:08] DONE svdpp_v5 in 3561.5s

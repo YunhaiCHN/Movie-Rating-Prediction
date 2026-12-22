@@ -1,0 +1,30 @@
+[2026-12-22 14:58:44] === v3 FULL-TRAIN UPDATE: Reuse 7 unchanged models + Retrain BellKor & Meta-SVD++ v5 ===
+[2026-12-22 14:58:44]   [reused] bias       | mean=3.4901 std=0.6628
+[2026-12-22 14:58:44]   [reused] slope_one  | mean=3.4800 std=0.6799
+[2026-12-22 14:58:44]   [reused] user_knn   | mean=3.5061 std=0.7408
+[2026-12-22 14:58:44]   [reused] item_knn   | mean=3.5171 std=0.7376
+[2026-12-22 14:58:44]   [reused] ease       | mean=3.5327 std=0.7345
+[2026-12-22 14:58:44]   [reused] als_mf     | mean=3.4910 std=0.6907
+[2026-12-22 14:58:44]   [reused] gbdt       | mean=3.4728 std=0.7063
+[2026-12-22 15:14:24]   [8/9] bellkor (2-seed) done (939.5s) | mean=3.4527 std=0.7103
+[2026-12-22 15:18:41]     svdpp_v5 seed=42 done
+[2026-12-22 15:22:41]     svdpp_v5 seed=101 done
+[2026-12-22 15:26:42]     svdpp_v5 seed=202 done
+[2026-12-22 15:30:45]     svdpp_v5 seed=303 done
+[2026-12-22 15:34:44]     svdpp_v5 seed=404 done
+[2026-12-22 15:38:42]     svdpp_v5 seed=1024 done
+[2026-12-22 15:42:39]     svdpp_v5 seed=2026 done
+[2026-12-22 15:42:39]   [9/9] svdpp_v5 (7-seed) done (1695.4s) | mean=3.4557 std=0.7057
+[2026-12-22 15:42:39] 
+=== FITTING VALIDATED v3 HYBRID3 STACKER & PREDICTING test.csv ===
+[2026-12-22 15:42:44] Full-val Ridge intercept=-0.145008 | weights={'bias': -0.4414, 'slope_one': 0.0231, 'user_knn': 0.0349, 'gbdt': 0.2516, 'ease': -0.252, 'item_knn': 0.4674, 'als_mf': 0.1636, 'bellkor': 0.3424, 'svdpp': 0.4466}
+[2026-12-22 16:07:18] Applied Hybrid3 (0.215/0.516/0.270):
+[2026-12-22 16:07:18]   p_ridge mean=3.4415 std=0.7533
+[2026-12-22 16:07:18]   p_gbdt  mean=3.4413 std=0.7599
+[2026-12-22 16:07:18]   p_ord   mean=3.4443 std=0.7558
+[2026-12-22 16:07:18]   p_final mean=3.4422 std=0.7561
+[2026-12-22 16:07:19] 
+SAVED & VERIFIED C:\Users\a4438\.gemini\antigravity\scratch\movie_rating_kaggle\submission_v3.csv
+[2026-12-22 16:07:19]   rows=200016 | min=1.01689 | mean=3.44216 | std=0.75613 | max=4.98163
+[2026-12-22 16:07:19]   clipped_at_1=0 | clipped_at_5=0
+[2026-12-22 16:07:19] TOTAL TIME: 4118.0s
